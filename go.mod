@@ -1,6 +1,6 @@
 module github.com/user00265/cdnsbl
 
-go 1.25.0
+go 1.27
 
 require (
 	github.com/ip2location/ip2location-go/v9 v9.8.0
